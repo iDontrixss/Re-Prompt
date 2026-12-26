@@ -21,7 +21,7 @@ Label each important claim: Verified (with evidence), Inference (with reasoning)
 Without an exit, the model fills in. Define what to do when information is missing: what is missing, why it matters, how to get it. Give a concrete exit sentence and explain the motive ("an honest incomplete answer is worth more than a complete invented one").
 
 ### 4. Separate verification
-After drafting, the model lists its factual claims and finds a supporting quote for each. Unsupported ones are removed or marked (e.g. with empty []). Works better as a separate pass, second call or tool than rereading the same answer. For high risk, run the same prompt several times and compare; discrepancies flag possible fabrication.
+After drafting, the model lists its factual claims and finds a supporting quote for each. Unsupported ones are removed or marked (e.g. with empty []). Works better as a separate pass, second request or a checking tool than rereading the same answer. For high risk, run the same prompt several times and compare; discrepancies flag possible fabrication.
 
 ### 5. What gets invented most
 URLs, verbatim quotes, figures, dates, function names and API parameters, version numbers, scientific papers and case law. Rule: "don't write them from memory; if they don't come from a source in this conversation, say you didn't verify them". For figures without data, ask for a range and its basis.

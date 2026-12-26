@@ -1,6 +1,6 @@
 # Prompt Engineer
 
-A skill that writes, audits and rewrites prompts, system prompts and SKILL.md files.
+A skill that writes, audits and rewrites prompts, system prompts and skills.
 
 ## What it does
 - Targets Claude by default, or another model when you ask.
@@ -12,7 +12,7 @@ A skill that writes, audits and rewrites prompts, system prompts and SKILL.md fi
 Ask for it in plain words, for example: "Write a prompt for a restaurant website" or "Review this system prompt".
 
 ## Data
-The plugin contains only instructions in Markdown: no scripts, hooks or servers. It sends no data anywhere. When the skill researches a model's guidance, it uses whatever search tools your Claude session already has.
+The plugin contains only instructions in Markdown: no executable code and no servers. It sends no data anywhere. When the skill researches a model's guidance, it uses whatever search tools your Claude session already has.
 
 ## License
 GPL-3.0-only. See LICENSE.
