@@ -1,7 +1,7 @@
 {
   "name": "re-prompt",
   "displayName": "Re Prompt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Writes and improves prompts, system prompts and skills for Claude or any other model. It first asks about what you left unsaid, then delivers a ready-to-paste prompt.",
   "author": { "name": "iDontrixss" },
   "license": "GPL-3.0-only",
