@@ -1,0 +1,8 @@
+{
+  "name": "prompt-engineer",
+  "version": "1.0.0",
+  "description": "Writes and improves prompts, system prompts and skills for Claude or any other model. It first asks about what you left unsaid, then delivers a ready-to-paste prompt.",
+  "author": { "name": "iDontrixss" },
+  "license": "GPL-3.0-only",
+  "keywords": ["prompts", "prompt-engineering", "skills"]
+}
